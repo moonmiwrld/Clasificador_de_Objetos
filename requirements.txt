@@ -1,13 +1,7 @@
-# Generar un requirements.txt ultra-compatible con versiones estables fijadas para evitar fallos de compilación en Streamlit Cloud
-requirements_ultra_estable = """streamlit>=1.30.0
-ultralytics>=8.1.0
-pillow>=10.0.0
-pandas>=2.0.0
-numpy>=1.23.5,<2.0.0
-opencv-python-headless>=4.8.0.0
-"""
+ultralytics
+streamlit
+opencv-python-headless
+pandas
+numpy
+pillow
 
-with open('requirements.txt', 'w', encoding='utf-8') as f:
-    f.write(requirements_ultra_estable)
-
-print("✅ requirements.txt actualizado con versiones ultra-compatibles de producción.")
