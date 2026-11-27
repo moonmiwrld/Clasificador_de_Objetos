@@ -1,12 +1,13 @@
-# Actualizar requirements.txt incluyendo la versión 'headless' de OpenCV para satisfacer los requisitos internos de Ultralytics sin problemas de dependencias en servidores cloud
-requirements_solucionado = """ultralytics
-streamlit
-pandas
-numpy
-pillow
-opencv-python-headless
+# Generar un requirements.txt ultra-compatible con versiones estables fijadas para evitar fallos de compilación en Streamlit Cloud
+requirements_ultra_estable = """streamlit>=1.30.0
+ultralytics>=8.1.0
+pillow>=10.0.0
+pandas>=2.0.0
+numpy>=1.23.5,<2.0.0
+opencv-python-headless>=4.8.0.0
 """
-with open('requirements.txt', 'w', encoding='utf-8') as f:
-    f.write(requirements_solucionado)
 
-print("✅ Archivo requirements.txt actualizado con opencv-python-headless para soporte interno de YOLO.")
+with open('requirements.txt', 'w', encoding='utf-8') as f:
+    f.write(requirements_ultra_estable)
+
+print("✅ requirements.txt actualizado con versiones ultra-compatibles de producción.")
