@@ -1,4 +1,5 @@
-import streamlit as st
+# 3. Crear el archivo de la aplicación interactiva app.py
+app_content = """import streamlit as st
 import cv2
 import numpy as np
 from ultralytics import YOLO
@@ -68,3 +69,8 @@ if archivo_subido is not None:
         st.dataframe(pd.DataFrame(detecciones))
     else:
         st.info("No se detectaron objetos con el nivel de confianza establecido.")
+"""
+
+with open('app.py', 'w') as f:
+    f.write(app_content)
+print("✅ Aplicación de Streamlit app.py generada con éxito.")
